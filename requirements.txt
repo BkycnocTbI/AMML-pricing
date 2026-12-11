@@ -1,0 +1,7 @@
+catboost==1.2.8
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.17.1
+threadpoolctl==3.6.0
+ipykernel==6.29.5
+nbconvert==7.16.6
